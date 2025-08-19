@@ -19,9 +19,9 @@
           background_color: '#ffffff',
           theme_color: '#000000',
           icons: [
-            { src: './public/E-STORE.png', sizes: '192x192', type: 'image/png' },
-            { src: './public/E-STORE.png', sizes: '512x512', type: 'image/png' },
-            { src: './public/E-STORE.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }
+            { src: './assets/E-STORE.png', sizes: '192x192', type: 'image/png' },
+            { src: './assets/E-STORE.png', sizes: '512x512', type: 'image/png' },
+            { src: './assets/E-STORE.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }
           ]
         }
       })
